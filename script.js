@@ -219,4 +219,175 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
+
+    // Authentication functionality
+    
+    // Password toggle functionality
+    window.togglePassword = function(inputId) {
+        const input = document.getElementById(inputId);
+        const toggle = input.parentElement.querySelector('.password-toggle i');
+        
+        if (input.type === 'password') {
+            input.type = 'text';
+            toggle.classList.remove('fa-eye');
+            toggle.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            toggle.classList.remove('fa-eye-slash');
+            toggle.classList.add('fa-eye');
+        }
+    };
+
+    // Password strength checker
+    const signupPassword = document.getElementById('signupPassword');
+    if (signupPassword) {
+        signupPassword.addEventListener('input', function() {
+            const password = this.value;
+            const strengthBar = document.querySelector('.strength-fill');
+            const strengthText = document.querySelector('.strength-text');
+            
+            let strength = 0;
+            let strengthLabel = '';
+            
+            // Check password criteria
+            if (password.length >= 8) strength += 25;
+            if (/[a-z]/.test(password)) strength += 25;
+            if (/[A-Z]/.test(password)) strength += 25;
+            if (/[0-9]/.test(password) || /[^A-Za-z0-9]/.test(password)) strength += 25;
+            
+            // Update strength bar
+            strengthBar.style.width = strength + '%';
+            
+            // Update strength label and color
+            if (strength === 0) {
+                strengthLabel = 'Password strength';
+                strengthBar.style.background = '#e0e0e0';
+            } else if (strength <= 25) {
+                strengthLabel = 'Weak';
+                strengthBar.style.background = '#ff4757';
+            } else if (strength <= 50) {
+                strengthLabel = 'Fair';
+                strengthBar.style.background = '#ffa502';
+            } else if (strength <= 75) {
+                strengthLabel = 'Good';
+                strengthBar.style.background = '#3742fa';
+            } else {
+                strengthLabel = 'Strong';
+                strengthBar.style.background = '#2ed573';
+            }
+            
+            strengthText.textContent = strengthLabel;
+        });
+    }
+
+    // Login form submission
+    const loginForm = document.querySelector('.login-form');
+    if (loginForm) {
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = this.querySelector('#loginEmail').value;
+            const password = this.querySelector('#loginPassword').value;
+            
+            // Create WhatsApp message for login attempt
+            const whatsappMessage = `🔐 LOGIN ATTEMPT 🔐\n\n` +
+                `Email: ${email}\n` +
+                `Time: ${new Date().toLocaleString()}\n\n` +
+                `Someone attempted to login with this email address.`;
+            
+            const whatsappUrl = `https://wa.me/233537364999?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            // Simulate login process
+            const submitBtn = this.querySelector('.auth-btn');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Signing In...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                // Open WhatsApp notification
+                window.open(whatsappUrl, '_blank');
+                
+                alert('Login successful! Welcome back to Little Angels.');
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Redirect to home page
+                window.location.href = 'index.html';
+            }, 2000);
+        });
+    }
+
+    // Signup form submission
+    const signupForm = document.querySelector('.signup-form');
+    if (signupForm) {
+        signupForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const firstName = this.querySelector('#firstName').value;
+            const lastName = this.querySelector('#lastName').value;
+            const email = this.querySelector('#signupEmail').value;
+            const phone = this.querySelector('#phoneNumber').value;
+            const accountType = this.querySelector('#accountType').value;
+            const password = this.querySelector('#signupPassword').value;
+            const confirmPassword = this.querySelector('#confirmPassword').value;
+            
+            // Validate passwords match
+            if (password !== confirmPassword) {
+                alert('Passwords do not match. Please try again.');
+                return;
+            }
+            
+            // Create WhatsApp message for new registration
+            const whatsappMessage = `👶 NEW USER REGISTRATION 👶\n\n` +
+                `Name: ${firstName} ${lastName}\n` +
+                `Email: ${email}\n` +
+                `Phone: ${phone}\n` +
+                `Account Type: ${accountType}\n` +
+                `Registration Time: ${new Date().toLocaleString()}\n\n` +
+                `Please welcome this new member to Little Angels!`;
+            
+            const whatsappUrl = `https://wa.me/233537364999?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            // Simulate registration process
+            const submitBtn = this.querySelector('.auth-btn');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Creating Account...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                // Open WhatsApp notification
+                window.open(whatsappUrl, '_blank');
+                
+                alert('Account created successfully! Welcome to Little Angels family.');
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Redirect to login page
+                window.location.href = 'login.html';
+            }, 3000);
+        });
+    }
+
+    // Social login buttons
+    document.querySelectorAll('.btn-social').forEach(button => {
+        button.addEventListener('click', function() {
+            const provider = this.classList.contains('google-btn') ? 'Google' : 'Facebook';
+            
+            const whatsappMessage = `🔗 SOCIAL LOGIN ATTEMPT 🔗\n\n` +
+                `Provider: ${provider}\n` +
+                `Time: ${new Date().toLocaleString()}\n\n` +
+                `Someone attempted to login using ${provider}.`;
+            
+            const whatsappUrl = `https://wa.me/233537364999?text=${encodeURIComponent(whatsappMessage)}`;
+            window.open(whatsappUrl, '_blank');
+            
+            alert(`${provider} login will be available soon! Please use email registration for now.`);
+        });
+    });
 });

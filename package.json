@@ -1,0 +1,27 @@
+{
+  "name": "little-angels-daycare",
+  "version": "1.0.0",
+  "description": "A modern, responsive website combining professional daycare services with an online baby products store",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve .",
+    "build": "echo 'No build process needed for static site'"
+  },
+  "keywords": [
+    "daycare",
+    "baby-store",
+    "childcare",
+    "responsive-website",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Little Angels Daycare",
+  "license": "MIT",
+  "homepage": "https://little-angels-daycare.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/little-angels-daycare.git"
+  }
+}
