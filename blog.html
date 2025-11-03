@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Resources - Little Angels</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-baby"></i>
+                <span>Little Angels</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="daycare.html" class="nav-link">Daycare</a></li>
+                <li><a href="shop.html" class="nav-link">Super Mart</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1><i class="fas fa-book-open"></i> Parenting Blog & Resources</h1>
+            <p>Expert tips, guides, and advice for new parents</p>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-article">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="article-placeholder">
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="featured-text">
+                    <span class="featured-badge">Featured Article</span>
+                    <h2>10 Essential Tips for New Parents</h2>
+                    <p>Starting your parenting journey can feel overwhelming. Our comprehensive guide covers everything from feeding schedules to sleep training, helping you navigate those precious first months with confidence.</p>
+                    <div class="article-meta">
+                        <span><i class="fas fa-calendar"></i> October 25, 2024</span>
+                        <span><i class="fas fa-clock"></i> 8 min read</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Read Full Article</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="blog-categories">
+        <div class="container">
+            <h2>Browse by Topic</h2>
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">All Articles</button>
+                <button class="tab-btn" data-category="newborn">Newborn Care</button>
+                <button class="tab-btn" data-category="care">Baby Care</button>
+                <button class="tab-btn" data-category="sleep">Sleep & Development</button>
+                <button class="tab-btn" data-category="safety">Safety Tips</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Articles -->
+    <section class="blog-articles">
+        <div class="container">
+            <div class="articles-grid">
+                <article class="article-card" data-category="newborn">
+                    <div class="article-image">
+                        <div class="article-placeholder">
+                            <i class="fas fa-baby"></i>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Newborn Care</span>
+                        <h3>Understanding Your Baby's First Weeks</h3>
+                        <p>Learn what to expect during those crucial first weeks and how to bond with your newborn.</p>
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> October 20, 2024</span>
+                            <span><i class="fas fa-clock"></i> 6 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="care">
+                    <div class="article-image">
+                        <div class="article-placeholder">
+                            <i class="fas fa-soap"></i>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Baby Care</span>
+                        <h3>Essential Baby Care Routines for New Parents</h3>
+                        <p>A comprehensive guide to daily care routines that keep your baby healthy and happy.</p>
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> October 18, 2024</span>
+                            <span><i class="fas fa-clock"></i> 10 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="sleep">
+                    <div class="article-image">
+                        <div class="article-placeholder">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Sleep & Development</span>
+                        <h3>Creating the Perfect Sleep Environment</h3>
+                        <p>Tips for establishing healthy sleep habits and creating a safe sleep space.</p>
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> October 15, 2024</span>
+                            <span><i class="fas fa-clock"></i> 7 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="safety">
+                    <div class="article-image">
+                        <div class="article-placeholder">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Safety Tips</span>
+                        <h3>Baby-Proofing Your Home: A Complete Checklist</h3>
+                        <p>Essential safety measures to protect your curious little explorer.</p>
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> October 12, 2024</span>
+                            <span><i class="fas fa-clock"></i> 12 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="feeding">
+                    <div class="article-image">
+                        <div class="article-placeholder">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Feeding & Nutrition</span>
+                        <h3>Starting Solid Foods: A Parent's Guide</h3>
+                        <p>When and how to introduce solid foods to your baby's diet safely.</p>
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> October 10, 2024</span>
+                            <span><i class="fas fa-clock"></i> 9 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="newborn">
+                    <div class="article-image">
+                        <div class="article-placeholder">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Newborn Care</span>
+                        <h3>Bonding with Your Baby: Building Strong Connections</h3>
+                        <p>Simple ways to strengthen your bond and support your baby's emotional development.</p>
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> October 8, 2024</span>
+                            <span><i class="fas fa-clock"></i> 8 min read</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated with Parenting Tips</h2>
+                <p>Get weekly articles and expert advice delivered to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daycare Services - Little Angels</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-baby"></i>
+                <span>Little Angels</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="daycare.html" class="nav-link active">Daycare</a></li>
+                <li><a href="shop.html" class="nav-link">Super Mart</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Daycare Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1><i class="fas fa-users"></i> Daycare Services</h1>
+            <p>Professional, loving care for your little angels</p>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs">
+        <div class="container">
+            <h2>Our Programs</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <i class="fas fa-baby"></i>
+                    <h3>Infant Care (6 weeks - 12 months)</h3>
+                    <ul>
+
+                        <li>Individualized feeding and nap schedules</li>
+                        <li>Sensory play and tummy time</li>
+                        <li>Daily reports for parents</li>
+                    </ul>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-child"></i>
+                    <h3>Toddler Program (1 - 2 years)</h3>
+                    <ul>
+                        <li>Structured learning activities</li>
+                        <li>Potty training support</li>
+                        <li>Music and movement</li>
+                        <li>Social skill development</li>
+                    </ul>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Preschool (3 - 5 years)</h3>
+                    <ul>
+                        <li>School readiness curriculum</li>
+                        <li>Arts and crafts</li>
+                        <li>Outdoor playground time</li>
+                        <li>Early literacy and math</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose Little Angels?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Flexible Hours</h3>
+                    <p>Monday-Friday, 8:30 AM - 6:30 PM</p>
+                    <p>Saturdays, 8:30 AM - 5PM</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Educational Activities</h3>
+                    <p>Age-appropriate learning and development programs</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-camera"></i>
+                    <h3>Live Updates</h3>
+                    <p>Photos and updates throughout the day</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-stethoscope"></i>
+                    <h3>Health & Safety</h3>
+                    <p>Licensed facility with trained staff</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="gallery">
+        <div class="container">
+            <h2>Our Facility</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-home"></i>
+                        <p>Cozy Reading Corner</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <p>Learning Center</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-tree"></i>
+                        <p>Outdoor Playground</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-bed"></i>
+                        <p>Nap Room</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enrollment Form -->
+    <section class="enrollment">
+        <div class="container">
+            <h2>Enrollment Form</h2>
+            <form class="enrollment-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="childName">Child's Name</label>
+                        <input type="text" id="childName" name="childName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="childAge">Child's Age</label>
+                        <select id="childAge" name="childAge" required>
+                            <option value="">Select Age</option>
+                            <option value="infant">6 weeks - 12 months</option>
+                            <option value="toddler">1 - 2 years</option>
+                            <option value="preschool">3 - 5 years</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="parentName">Parent/Guardian Name</label>
+                        <input type="text" id="parentName" name="parentName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="startDate">Preferred Start Date</label>
+                    <input type="date" id="startDate" name="startDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Additional Information</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="Any special needs, allergies, or questions..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Enrollment</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Angels - Daycare & Baby Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-baby"></i>
+                <span>Little Angels</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="daycare.html" class="nav-link">Daycare</a></li>
+                <li><a href="shop.html" class="nav-link">Super Mart</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Welcome to Little Angels</h1>
+                <p>Where loving care meets everything your baby needs</p>
+                <div class="hero-buttons">
+                    <a href="#daycare" class="btn btn-primary">
+                        <i class="fas fa-heart"></i>
+                        Daycare Services
+                    </a>
+                    <a href="#shop" class="btn btn-secondary">
+                        <i class="fas fa-shopping-cart"></i>
+                        Shop Baby Products
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-placeholder">
+                    <i class="fas fa-baby-carriage"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="quick-grid">
+                <div class="quick-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Daycare Programs</h3>
+                    <p>Safe, nurturing environment for your little ones</p>
+                    <a href="#daycare" class="quick-btn">Learn More</a>
+                </div>
+                <div class="quick-card">
+                    <i class="fas fa-store"></i>
+                    <h3>Baby Super Mart</h3>
+                    <p>Everything you need for your baby in one place</p>
+                    <a href="#shop" class="quick-btn">Shop Now</a>
+                </div>
+                <div class="quick-card">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Parenting Resources</h3>
+                    <p>Tips, guides, and expert advice for parents</p>
+                    <a href="#blog" class="quick-btn">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Modal -->
+    <div id="catalogModal" class="modal">
+        <div class="modal-content catalog-modal">
+            <div class="modal-header">
+                <h2><i class="fas fa-store"></i> Baby Products Catalog</h2>
+                <span class="close-catalog">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="catalog-grid">
+                    <div class="catalog-category">
+                        <div class="catalog-image">
+                            <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=300&h=300&fit=crop&crop=center" alt="Diapers & Wipes">
+                        </div>
+                        <h3>Diapers & Wipes</h3>
+                        <p>Premium quality diapers and gentle wipes for your baby's comfort</p>
+                        <ul>
+                            <li>Premium Diapers (All Sizes)</li>
+                            <li>Gentle Baby Wipes</li>
+                            <li>Overnight Protection</li>
+                            <li>Sensitive Skin Formula</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="catalog-category">
+                        <div class="catalog-image">
+                            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=300&h=300&fit=crop&crop=center" alt="Baby Care">
+                        </div>
+                        <h3>Baby Care Products</h3>
+                        <p>Essential care products for your baby's health and hygiene</p>
+                        <ul>
+                            <li>Baby Shampoo & Body Wash</li>
+                            <li>Moisturizing Lotion</li>
+                            <li>Baby Oil</li>
+                            <li>Diaper Rash Cream</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="catalog-category">
+                        <div class="catalog-image">
+                            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=300&h=300&fit=crop&crop=center" alt="Baby Clothes">
+                        </div>
+                        <h3>Baby Clothes</h3>
+                        <p>Comfortable and adorable clothing for every occasion</p>
+                        <ul>
+                            <li>Cotton Onesies</li>
+                            <li>Baby Rompers</li>
+                            <li>Dress Collections</li>
+                            <li>Cozy Socks & Accessories</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="catalog-category">
+                        <div class="catalog-image">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=300&h=300&fit=crop&crop=center" alt="Shoes & Accessories">
+                        </div>
+                        <h3>Shoes & Accessories</h3>
+                        <p>Footwear and accessories for your growing baby</p>
+                        <ul>
+                            <li>Soft Baby Booties</li>
+                            <li>First Walker Shoes</li>
+                            <li>Sun Protection Hats</li>
+                            <li>Mittens & Booties Sets</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="catalog-category">
+                        <div class="catalog-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop&crop=center" alt="Toys & Games">
+                        </div>
+                        <h3>Toys & Games</h3>
+                        <p>Educational and fun toys for development and play</p>
+                        <ul>
+                            <li>Soft Plush Toys</li>
+                            <li>Stacking Rings</li>
+                            <li>Educational Toys</li>
+                            <li>Teething Toys</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="catalog-category">
+                        <div class="catalog-image">
+                            <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=300&h=300&fit=crop&crop=center" alt="Feeding Essentials">
+                        </div>
+                        <h3>Feeding Essentials</h3>
+                        <p>Everything you need for feeding time</p>
+                        <ul>
+                            <li>Baby Bottles</li>
+                            <li>Sippy Cups</li>
+                            <li>Bibs & Burp Cloths</li>
+                            <li>High Chair Accessories</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary close-catalog-btn">Close Catalog</button>
+                <a href="shop.html" class="btn btn-primary">Visit Full Store</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
